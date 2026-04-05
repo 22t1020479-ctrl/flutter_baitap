@@ -26,9 +26,9 @@ Widget item() {
       color: Colors.white,
       
       image: const DecorationImage(
-        image: AssetImage('assets/images/place1.png'), // ảnh background
-        fit: BoxFit.cover, // phủ toàn bộ container
-        opacity: 0.3, // giảm độ sáng để text đọc được
+        image: AssetImage('assets/images/place1.png'), 
+        fit: BoxFit.cover, 
+        opacity: 0.3, 
       ),
     ),
     child: Row(
@@ -54,7 +54,6 @@ Widget item() {
         ),
         IconButton(
           onPressed: () {
-            print("hello");
           },
           icon: const Icon(Icons.more_horiz),
         )

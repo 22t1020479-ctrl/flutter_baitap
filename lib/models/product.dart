@@ -1,4 +1,4 @@
-class Rating {
+/*class Rating {
   final double rate;
   final int count;
 
@@ -47,4 +47,4 @@ rating: Rating.fromJson(json['rating'] as Map<String, dynamic>?),
   );
 }
 
-}
+}*/

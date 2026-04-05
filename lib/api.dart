@@ -1,5 +1,5 @@
 
-import 'package:BAI02/models/product.dart';
+/*import 'package:BAI02/models/product.dart';
 import 'package:dio/dio.dart';
 
 class API {
@@ -21,4 +21,4 @@ class API {
   }
 }
 
-var testAPI = API();
+var testAPI = API();*/
